@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 255 990 750" width="2376" height="1800">
+  <defs>
+    <linearGradient id="gChev" gradientUnits="userSpaceOnUse" x1="200" y1="320" x2="520" y2="620">
+      <stop offset="0" stop-color="#0c4f8f"/>
+      <stop offset=".5" stop-color="#03295a"/>
+      <stop offset="1" stop-color="#00132e"/>
+    </linearGradient>
+    <linearGradient id="gBar" gradientUnits="userSpaceOnUse" x1="800" y1="545" x2="380" y2="930">
+      <stop offset="0" stop-color="#0b4e8e"/>
+      <stop offset=".45" stop-color="#032a5b"/>
+      <stop offset="1" stop-color="#00173a"/>
+    </linearGradient>
+    <linearGradient id="gCar" gradientUnits="userSpaceOnUse" x1="700" y1="640" x2="900" y2="930">
+      <stop offset="0" stop-color="#0a3f78"/>
+      <stop offset=".5" stop-color="#03295a"/>
+      <stop offset="1" stop-color="#001a40"/>
+    </linearGradient>
+    <linearGradient id="gGreen" gradientUnits="userSpaceOnUse" x1="430" y1="720" x2="985" y2="300">
+      <stop offset="0" stop-color="#0cbf3a"/>
+      <stop offset=".3" stop-color="#17dc4b"/>
+      <stop offset=".5" stop-color="#22f75e"/>
+      <stop offset=".72" stop-color="#14d543"/>
+      <stop offset="1" stop-color="#05ae1c"/>
+    </linearGradient>
+    <linearGradient id="gFold" gradientUnits="userSpaceOnUse" x1="550" y1="500" x2="680" y2="465">
+      <stop offset="0" stop-color="#0a7a2a"/>
+      <stop offset=".6" stop-color="#05561b"/>
+      <stop offset="1" stop-color="#0a6a24"/>
+    </linearGradient>
+    <linearGradient id="gSwoosh" gradientUnits="userSpaceOnUse" x1="440" y1="930" x2="960" y2="735">
+      <stop offset="0" stop-color="#62e016"/>
+      <stop offset=".35" stop-color="#22c92a"/>
+      <stop offset=".7" stop-color="#0c9a35"/>
+      <stop offset="1" stop-color="#0a5f3e"/>
+    </linearGradient>
+    <linearGradient id="gEdge" gradientUnits="userSpaceOnUse" x1="0" y1="320" x2="0" y2="420">
+      <stop offset="0" stop-color="#6a9be0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#6a9be0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ribbon"><path id="rib" d="M415 682 L660 330 C680 300 705 282 740 282 L985 282 L905 410 C885 442 855 465 815 465 L735 465 C690 467 655 485 620 525 L465 742 Z"/></clipPath>
+    <mask id="barCut" maskUnits="userSpaceOnUse" x="130" y="255" width="990" height="750">
+      <rect x="130" y="255" width="990" height="750" fill="#fff"/>
+      <path fill="#000" d="M760 628 C700 630 640 655 595 700 C560 735 520 765 480 790 C440 815 405 850 412 890 C415 915 425 930 440 945 L1200 945 L1200 628 Z"/>
+    </mask>
+    <filter id="lift" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="5" dy="5" stdDeviation="5" flood-color="#000814" flood-opacity=".3"/>
+    </filter>
+    <filter id="soft2"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <!-- Y: navy chevron and lower bar (bar trimmed to leave a white gap around the car) -->
+  <path fill="url(#gChev)" d="M152 327 L372 327 C410 327 440 340 462 368 L552 488 L415 680 Z"/>
+  <path fill="url(#gEdge)" d="M152 327 L372 327 C410 327 440 340 462 368 L552 488 L415 680 Z"/>
+  <path fill="url(#gBar)" mask="url(#barCut)" d="M615 543 L812 543 L540 940 L343 940 Z"/>
+
+  <!-- green ribbon -->
+  <g filter="url(#lift)"><use href="#rib" fill="url(#gGreen)"/></g>
+  <g clip-path="url(#ribbon)">
+    <path d="M540 505 C575 482 620 468 680 465 C650 470 632 490 620 525 C595 515 570 508 540 505 Z" fill="url(#gFold)"/>
+    <path d="M545 501 C580 480 625 468 678 465" stroke="#8af59a" stroke-opacity=".45" stroke-width="2.5" fill="none" filter="url(#soft2)"/>
+    <path d="M415 682 L660 330" stroke="#d2ffdc" stroke-opacity=".35" stroke-width="5" fill="none" filter="url(#soft2)"/>
+  </g>
+
+  <!-- car -->
+  <g fill="url(#gCar)">
+    <!-- roof -->
+    <path d="M615 748 C655 700 690 662 730 650 C790 636 885 636 930 652 C958 664 978 690 1003 722 C880 728 730 736 615 748 Z"/>
+    <!-- mirror -->
+    <path d="M1003 714 C1006 706 1014 702 1028 702 L1062 705 C1078 708 1080 722 1066 729 C1055 736 1042 739 1030 737 C1018 735 1008 726 1003 714 Z"/>
+    <!-- front face -->
+    <path d="M598 790 L742 812 C755 820 765 824 785 824 L945 824 C960 824 966 818 978 812 L1068 778 C1082 795 1092 830 1092 870 C1092 900 1086 912 1062 915 C1052 916 1046 913 1040 907 L1000 868 C992 862 986 862 972 862 L735 862 C722 862 716 866 708 873 L640 920 L575 908 C570 868 576 828 598 790 Z"/>
+    <!-- lower grille -->
+    <path d="M686 926 L720 892 C728 884 735 881 748 881 L962 881 C974 881 980 885 987 892 L1022 926 Z"/>
+  </g>
+  <!-- headlights -->
+  <g fill="#fff">
+    <path d="M622 797 L735 815 C748 822 752 828 740 829 L638 829 C626 826 620 812 622 797 Z"/>
+    <path d="M1062 792 C1067 806 1062 822 1050 827 L978 829 C966 829 968 821 977 816 Z"/>
+  </g>
+
+  <!-- green swoosh with a white keyline -->
+  <path fill="url(#gSwoosh)" stroke="#fff" stroke-width="12" paint-order="stroke" stroke-linejoin="round"
+        d="M962 733 C800 735 640 760 540 810 C462 850 420 890 440 925 C470 975 650 985 800 978 C880 974 940 963 985 950 C900 962 800 968 700 965 C600 960 520 940 517 895 C515 860 560 825 620 800 C720 762 850 742 962 733 Z"/>
+</svg>

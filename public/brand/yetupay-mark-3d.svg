@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="190 50 680 540" width="2040" height="1620">
+  <defs>
+    <linearGradient id="pWave" gradientUnits="userSpaceOnUse" x1="760" y1="60" x2="840" y2="160">
+      <stop offset="0" stop-color="#3ee06a"/><stop offset="1" stop-color="#12a84a"/>
+    </linearGradient>
+  </defs>
+  
+  <defs>
+    <linearGradient id="gTop" gradientUnits="userSpaceOnUse" x1="205" y1="185" x2="450" y2="385">
+      <stop offset="0" stop-color="#124c86"/>
+      <stop offset=".45" stop-color="#062f5e"/>
+      <stop offset="1" stop-color="#000c1e"/>
+    </linearGradient>
+    <linearGradient id="gLow" gradientUnits="userSpaceOnUse" x1="640" y1="322" x2="390" y2="575">
+      <stop offset="0" stop-color="#0f4a86"/>
+      <stop offset=".5" stop-color="#042b5b"/>
+      <stop offset="1" stop-color="#00122d"/>
+    </linearGradient>
+    <linearGradient id="gGreen" gradientUnits="userSpaceOnUse" x1="400" y1="330" x2="748" y2="230">
+      <stop offset="0" stop-color="#1aad3c"/>
+      <stop offset=".28" stop-color="#2cc94c"/>
+      <stop offset=".5" stop-color="#5be56a"/>
+      <stop offset=".64" stop-color="#58e067"/>
+      <stop offset="1" stop-color="#2c9c2a"/>
+    </linearGradient>
+    <!-- underside of the ribbon where it folds -->
+    <linearGradient id="gFold" gradientUnits="userSpaceOnUse" x1="440" y1="330" x2="560" y2="278">
+      <stop offset="0" stop-color="#1b8f35"/>
+      <stop offset=".6" stop-color="#0d6d24"/>
+      <stop offset="1" stop-color="#075a1b"/>
+    </linearGradient>
+    <!-- soft sheen across the top flag -->
+    <linearGradient id="gSheen" gradientUnits="userSpaceOnUse" x1="0" y1="150" x2="0" y2="280">
+      <stop offset="0" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <!-- top-edge light on the navy pieces -->
+    <linearGradient id="gEdge" gradientUnits="userSpaceOnUse" x1="0" y1="185" x2="0" y2="260">
+      <stop offset="0" stop-color="#5d8fd0" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#5d8fd0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gEdge2" gradientUnits="userSpaceOnUse" x1="0" y1="322" x2="0" y2="400">
+      <stop offset="0" stop-color="#5d8fd0" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#5d8fd0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ribbon"><path id="rib" d="M380 410 L520 205 C545 168 570 150 600 150 L748 150 L690 245 C678 265 660 275 635 275 L570 275 C540 275 520 290 505 315 L410 452 Z"/></clipPath>
+    <clipPath id="navyTopClip"><path d="M202 185 L345 185 C372 185 392 197 408 218 L470 300 L380 410 Z"/></clipPath>
+    <filter id="lift" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="7" dy="6" stdDeviation="6" flood-color="#000814" flood-opacity=".35"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="soft2"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <!-- navy chevron (top-left) -->
+  <path d="M202 185 L345 185 C372 185 392 197 408 218 L470 300 L380 410 Z" fill="url(#gTop)"/>
+  <path d="M202 185 L345 185 C372 185 392 197 408 218 L470 300 L380 410 Z" fill="url(#gEdge)"/>
+  <!-- the Y's lower stroke is a payment card, slanted to match the Y -->
+  <defs>
+    <linearGradient id="pCard" gradientUnits="userSpaceOnUse" x1="343" y1="322" x2="478" y2="572">
+      <stop offset="0" stop-color="#1d5aa0"/><stop offset=".5" stop-color="#0a3166"/><stop offset="1" stop-color="#021433"/>
+    </linearGradient>
+    <linearGradient id="pShine" gradientUnits="userSpaceOnUse" x1="343" y1="0" x2="478" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".45" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pChip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd36b"/><stop offset=".5" stop-color="#f2a516"/><stop offset="1" stop-color="#c97a00"/>
+    </linearGradient>
+    <linearGradient id="pStripe" gradientUnits="userSpaceOnUse" x1="343" y1="0" x2="478" y2="0">
+      <stop offset="0" stop-color="#1fd760"/><stop offset="1" stop-color="#0c9a3c"/>
+    </linearGradient>
+    <clipPath id="pCardClip"><rect x="343" y="322" width="140" height="250" rx="16"/></clipPath>
+  </defs>
+  <g transform="translate(343 572) skewX(-33.7) translate(-343 -572)">
+    <rect x="343" y="322" width="140" height="250" rx="16" fill="url(#pCard)" filter="url(#lift)"/>
+    <g clip-path="url(#pCardClip)">
+      <rect x="343" y="322" width="140" height="250" fill="url(#pShine)"/>
+      <rect x="343" y="352" width="140" height="13" fill="url(#pStripe)"/>
+      <rect x="361" y="392" width="40" height="31" rx="6" fill="url(#pChip)"/>
+      <path d="M361 407.5 H401 M374 392 V423 M388 392 V423" stroke="#a86500" stroke-opacity=".55" stroke-width="1.6"/>
+      <g fill="#fff" fill-opacity=".55">
+        <circle cx="362" cy="540" r="3"/><circle cx="372" cy="540" r="3"/><circle cx="382" cy="540" r="3"/><circle cx="392" cy="540" r="3"/>
+        <circle cx="410" cy="540" r="3"/><circle cx="420" cy="540" r="3"/><circle cx="430" cy="540" r="3"/><circle cx="440" cy="540" r="3"/>
+      </g>
+      <rect x="343" y="322" width="140" height="250" rx="16" fill="none" stroke="#7fb2ff" stroke-opacity=".35" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- green ribbon, lifted with a soft shadow -->
+  <g filter="url(#lift)">
+    <use href="#rib" fill="url(#gGreen)"/>
+  </g>
+  <g clip-path="url(#ribbon)">
+    <path d="M300 140 H760 V280 H300 Z" fill="url(#gSheen)"/>
+    <!-- fold / back face -->
+    <path d="M446 313 C480 291 528 278 572 276 C541 276 520 291 505 316 C480 322 455 333 431 335 Z" fill="url(#gFold)"/>
+    <path d="M446 313 C480 291 528 278 572 276" stroke="#7af08a" stroke-opacity=".5" stroke-width="2.5" fill="none" filter="url(#soft2)"/>
+    <!-- light edge along the ribbon's left side -->
+    <path d="M380 410 L520 205" stroke="#c8ffd6" stroke-opacity=".35" stroke-width="5" fill="none" filter="url(#soft2)"/>
+  </g>
+
+  <!-- contactless waves from the Y's top-right tip -->
+  <g fill="none" stroke="url(#pWave)" stroke-width="11" stroke-linecap="round" filter="url(#lift)"><path d="M753.0 120.0 A30 30 0 0 1 782.0 149.0" stroke-opacity="1"/><path d="M754.0 94.0 A56 56 0 0 1 808.0 148.0" stroke-opacity="0.75"/><path d="M754.9 68.0 A82 82 0 0 1 834.0 147.1" stroke-opacity="0.5"/></g>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="355 212 535 535" width="2140" height="2140">
+  <defs>
+    <linearGradient id="gNavy" gradientUnits="userSpaceOnUse" x1="420" y1="250" x2="760" y2="720">
+      <stop offset="0" stop-color="#1b4e92"/>
+      <stop offset=".45" stop-color="#0c2f69"/>
+      <stop offset="1" stop-color="#061d48"/>
+    </linearGradient>
+    <linearGradient id="gRoofL" gradientUnits="userSpaceOnUse" x1="380" y1="300" x2="640" y2="460">
+      <stop offset="0" stop-color="#1d5299"/>
+      <stop offset=".6" stop-color="#0d3170"/>
+      <stop offset="1" stop-color="#08235a"/>
+    </linearGradient>
+    <linearGradient id="gGreen" gradientUnits="userSpaceOnUse" x1="610" y1="240" x2="870" y2="460">
+      <stop offset="0" stop-color="#2fd07a"/>
+      <stop offset=".45" stop-color="#17a85e"/>
+      <stop offset="1" stop-color="#0e8a4a"/>
+    </linearGradient>
+    <linearGradient id="gDoor" gradientUnits="userSpaceOnUse" x1="590" y1="585" x2="660" y2="712">
+      <stop offset="0" stop-color="#2cc574"/>
+      <stop offset="1" stop-color="#0f8a4b"/>
+    </linearGradient>
+    <linearGradient id="gWin" gradientUnits="userSpaceOnUse" x1="588" y1="374" x2="658" y2="442">
+      <stop offset="0" stop-color="#ffc233"/>
+      <stop offset="1" stop-color="#f29a0b"/>
+    </linearGradient>
+    <linearGradient id="gShine" gradientUnits="userSpaceOnUse" x1="0" y1="230" x2="0" y2="330">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gYEdge" gradientUnits="userSpaceOnUse" x1="0" y1="414" x2="0" y2="470">
+      <stop offset="0" stop-color="#6d9be0" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#6d9be0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="lift" filterUnits="userSpaceOnUse" x="340" y="200" width="570" height="560">
+      <feDropShadow dx="4" dy="6" stdDeviation="6" flood-color="#00112a" flood-opacity=".28"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.6"/></filter>
+  </defs>
+
+  <!-- chimney (behind the roof) -->
+  <rect x="770" y="279" width="66" height="96" rx="9" fill="url(#gGreen)"/>
+  <rect x="770" y="279" width="66" height="30" rx="9" fill="url(#gShine)"/>
+
+  <!-- the Y with the door -->
+  <g filter="url(#lift)">
+    <path fill="url(#gNavy)" d="M448 456 L493 416 L622 522 L745 416 L797 458 L707 548 L707 703 L540 693 L540 548 Z"/>
+  </g>
+  <path fill="url(#gYEdge)" d="M448 456 L493 416 L622 522 L745 416 L797 458 L707 548 L707 703 L540 693 L540 548 Z"/>
+  <!-- white door frame, green door, knob -->
+  <path fill="#fff" d="M567 697 V610 A57 57 0 0 1 681 610 V703 Z"/>
+  <path fill="url(#gDoor)" d="M587 712 V620 A37 37 0 0 1 661 620 V712 Z"/>
+  <path d="M590 622 A34 34 0 0 1 640 592" stroke="#7af2ad" stroke-opacity=".6" stroke-width="3" fill="none" filter="url(#soft)"/>
+  <circle cx="639" cy="641" r="7" fill="#fff"/>
+
+  <!-- window -->
+  <g filter="url(#lift)">
+    <rect x="588" y="374" width="32" height="31" rx="5" fill="url(#gWin)"/>
+    <rect x="626" y="374" width="32" height="31" rx="5" fill="url(#gWin)"/>
+    <rect x="588" y="411" width="32" height="31" rx="5" fill="url(#gWin)"/>
+    <rect x="626" y="411" width="32" height="31" rx="5" fill="url(#gWin)"/>
+  </g>
+
+  <!-- roof: navy left, green right on top -->
+  <g filter="url(#lift)">
+    <line x1="409" y1="430" x2="618" y2="270" stroke="url(#gRoofL)" stroke-width="64" stroke-linecap="round"/>
+    <line x1="628" y1="262" x2="834" y2="432" stroke="url(#gGreen)" stroke-width="64" stroke-linecap="round"/>
+  </g>
+  <line x1="412" y1="414" x2="606" y2="266" stroke="#fff" stroke-opacity=".18" stroke-width="10" stroke-linecap="round" filter="url(#soft)"/>
+  <line x1="640" y1="250" x2="826" y2="404" stroke="#fff" stroke-opacity=".28" stroke-width="10" stroke-linecap="round" filter="url(#soft)"/>
+
+  <!-- ground swoosh -->
+  <path fill="url(#gGreen)" d="M483 722 C530 705 590 698 660 697 L660 712 C590 712 530 716 483 722 Z"/>
+</svg>
