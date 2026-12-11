@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { themeBootScript } from "@/lib/daycycle";
+import WaveFollow from "@/components/WaveFollow";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -24,7 +25,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {/* pick light/dark from the visitor's clock before first paint */}
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
       </head>
-      <body>{children}</body>
+      <body>{children}<WaveFollow /></body>
     </html>
   );
 }

@@ -1415,6 +1415,18 @@ a.in-owner:hover { background: rgba(18,184,74,.2); }
 @media (prefers-reduced-motion: reduce) {
   :is(section + section, section + .site-end), :is(section + section, section + .site-end)::before { animation: none; }
 }
+/* with JS (WaveFollow), the waves follow the mouse: the offsets come from --wave-xa / --wave-xb */
+.wave-js :is(section + section, section + .site-end) {
+  animation: none;
+  -webkit-mask-position: var(--wave-xa, 0) 0, 0 calc(var(--curve) - 1px);
+          mask-position: var(--wave-xa, 0) 0, 0 calc(var(--curve) - 1px);
+}
+.wave-js :is(section + section, section + .site-end)::before { animation: none; background-position: var(--wave-xa, 0) 0; }
+.wave-js :is(section + section + section:nth-of-type(odd)) {
+  -webkit-mask-position: var(--wave-xb, 0) 0, 0 calc(var(--curve) - 1px);
+          mask-position: var(--wave-xb, 0) 0, 0 calc(var(--curve) - 1px);
+}
+.wave-js :is(section + section + section:nth-of-type(odd))::before { background-position: var(--wave-xb, 0) 0; }
 /* media inside curved sections starts above the padding box, so the curve (not a straight line) is its edge */
 .ab-impact__video, .ab-impact__shade { top: calc(var(--curve) * -1); height: calc(100% + var(--curve)); }
 
